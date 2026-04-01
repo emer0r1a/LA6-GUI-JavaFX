@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Group?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.DialogPane?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="361.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.la6gui.FoodController">
+    <children>
+        <Label fx:id="statusLabel" alignment="CENTER" contentDisplay="CENTER" layoutX="126.0" layoutY="68.0" prefHeight="17.0" prefWidth="51.0" text="Foods" textAlignment="CENTER">
+         <font>
+            <Font name="System Bold" size="15.0" />
+         </font>
+      </Label>
+      <Label fx:id="statusLabel1" alignment="CENTER" contentDisplay="CENTER" layoutX="381.0" layoutY="68.0" prefHeight="21.0" prefWidth="96.0" text="Discounts" textAlignment="CENTER">
+         <font>
+            <Font name="System Bold" size="15.0" />
+         </font>
+      </Label>
+      <VBox layoutX="76.0" layoutY="107.0" prefHeight="200.0" prefWidth="103.0" spacing="10.0">
+         <children>
+            <CheckBox fx:id="cPizza" mnemonicParsing="false" text="Pizza" />
+            <CheckBox fx:id="cBurger" mnemonicParsing="false" text="Burger" />
+            <CheckBox fx:id="cFries" layoutX="10.0" layoutY="27.0" mnemonicParsing="false" text="Fries" />
+            <CheckBox fx:id="cSoftDrinks" layoutX="10.0" layoutY="44.0" mnemonicParsing="false" text="Soft Drinks" />
+            <CheckBox fx:id="cTea" layoutX="10.0" layoutY="61.0" mnemonicParsing="false" text="Tea" />
+            <CheckBox fx:id="cSundae" layoutX="10.0" layoutY="78.0" mnemonicParsing="false" text="Sundae" />
+         </children>
+      </VBox>
+      <VBox layoutX="188.0" layoutY="107.0" prefHeight="200.0" prefWidth="100.0" spacing="10.0">
+         <children>
+            <Label text="Php 100" />
+            <Label layoutX="10.0" layoutY="10.0" text="Php 80" />
+            <Label layoutX="10.0" layoutY="27.0" text="Php 65" />
+            <Label layoutX="10.0" layoutY="44.0" text="Php 55" />
+            <Label layoutX="10.0" layoutY="61.0" text="Php 50" />
+            <Label layoutX="10.0" layoutY="78.0" text="Php 40" />
+         </children>
+      </VBox>
+      <VBox layoutX="389.0" layoutY="107.0" prefHeight="200.0" prefWidth="100.0" spacing="10.0">
+         <children>
+            <Group>
+               <children>
+                  <RadioButton fx:id="rbNone" mnemonicParsing="false" selected="true" text="None" />
+                  <RadioButton fx:id="rb5" layoutY="27.0" mnemonicParsing="false" text="5% Off" />
+                  <RadioButton fx:id="rb10" layoutY="54.0" mnemonicParsing="false" text="10% Off" />
+                  <RadioButton fx:id="rb15" layoutY="81.0" mnemonicParsing="false" text="15% Off" />
+               </children>
+            </Group>
+         </children>
+      </VBox>
+      <Button fx:id="btnOrder" layoutX="244.0" layoutY="301.0" mnemonicParsing="false" onAction="#calculateTotal" prefHeight="38.0" prefWidth="112.0" text="Order">
+         <font>
+            <Font name="System Bold" size="17.0" />
+         </font>
+      </Button>
+      <VBox fx:id="dialogPane" alignment="CENTER" layoutX="87.0" layoutY="89.0" prefHeight="200.0" prefWidth="426.0" visible="false">
+         <children>
+            <DialogPane prefHeight="139.0" prefWidth="426.0" style="-fx-background-color: gray;">
+               <padding>
+                  <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+               </padding>
+               <content>
+                  <Label fx:id="orderTotal" prefHeight="132.0" prefWidth="310.0" text="The total price is Php 0.00" textFill="WHITE">
+                     <font>
+                        <Font name="System Bold" size="18.0" />
+                     </font>
+                  </Label>
+               </content>
+            </DialogPane>
+            <Button mnemonicParsing="false" onAction="#orderSuccess" prefHeight="27.0" prefWidth="436.0" text="Confirm" />
+         </children>
+      </VBox>
+    </children>
+</Pane>

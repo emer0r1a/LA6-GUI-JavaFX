@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="361.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.la6gui.CharacterController">
+   <children>
+      <HBox alignment="CENTER" layoutX="48.0" layoutY="50.0" prefHeight="129.0" prefWidth="505.0">
+         <children>
+            <Label fx:id="textLabel" text="ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789" textAlignment="CENTER">
+               <font>
+                  <Font name="Gill Sans MT Bold" size="19.0" />
+               </font>
+            </Label>
+         </children>
+      </HBox>
+      <HBox alignment="CENTER" layoutX="68.0" layoutY="192.0" prefHeight="56.0" prefWidth="466.0" spacing="50.0">
+         <children>
+            <CheckBox fx:id="vowelCheckbox" mnemonicParsing="false" prefHeight="21.0" prefWidth="84.0" text="Vowels">
+               <font>
+                  <Font name="Gill Sans MT Bold" size="15.0" />
+               </font>
+            </CheckBox>
+            <CheckBox fx:id="consonantCheckbox" layoutX="10.0" layoutY="10.0" mnemonicParsing="false" prefHeight="17.0" prefWidth="117.0" text="Consonants">
+               <font>
+                  <Font name="Gill Sans MT Bold" size="15.0" />
+               </font>
+            </CheckBox>
+            <CheckBox fx:id="numberCheckbox" layoutX="127.0" layoutY="10.0" mnemonicParsing="false" prefHeight="21.0" prefWidth="99.0" text="Numbers">
+               <font>
+                  <Font name="Gill Sans MT Bold" size="15.0" />
+               </font>
+            </CheckBox>
+         </children>
+         <padding>
+            <Insets left="10.0" right="10.0" />
+         </padding>
+      </HBox>
+      <HBox alignment="TOP_CENTER" layoutX="68.0" layoutY="268.0" prefHeight="56.0" prefWidth="466.0" spacing="70.0">
+         <children>
+            <Button fx:id="removeButton" mnemonicParsing="false" onAction="#removeButtonClicked" prefHeight="32.0" prefWidth="111.0" text="Remove">
+               <font>
+                  <Font name="Gill Sans MT Bold" size="17.0" />
+               </font>
+            </Button>
+            <Button fx:id="restoreButton" mnemonicParsing="false" onAction="#restoreButtonClicked" prefHeight="32.0" prefWidth="111.0" text="Restore">
+               <font>
+                  <Font name="Gill Sans MT Bold" size="17.0" />
+               </font>
+            </Button>
+         </children>
+         <padding>
+            <Insets left="10.0" right="10.0" />
+         </padding>
+      </HBox>
+   </children>
+</Pane>
